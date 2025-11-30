@@ -1,0 +1,5 @@
+2025-11-30T14:04:10.891816100 - Emergencia: Accidente de trafico con heridos | Ubicación: Torrevieja | Usuario: Eduardo (123456789)
+2025-11-30T14:04:12.911871100 - Emergencia: Accidente Vehicular | Ubicación: Lat:12.34, Lon:56.78 | Usuario: AutoUser (000-0000)
+Emergencia: Rotura de brazo, Ubicación: Alicante, Usuario: Marta, Teléfono: 123456789, Gravedad: 7
+Emergencia: Caida, Ubicación: Redovan, Usuario: Eduardo, Teléfono: 777888999, Gravedad: 8
+Emergencia: Accidente laboral, Ubicación: Alicante, Usuario: Eduardo, Teléfono: 444555444, Gravedad: 8
